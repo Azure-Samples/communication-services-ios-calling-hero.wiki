@@ -2,5 +2,13 @@ Below is a list of known issues related to this sample. These issues are activel
 
 - [Issue 178](https://github.com/Azure/Communication/issues/232) Configuration screen does not handle landscape mode correctly
 - [Issue 191](https://github.com/Azure/Communication/issues/191) Call screen UI flashes to video off briefly when joining a call with video on
-- [Issue 192](https://github.com/Azure/Communication/issues/192) TokenRefresherClosure returns an error and SDK crashes
+- [Issue 410](https://github.com/Azure/Communication/issues/410) TokenRefresherClosure returns an error and SDK crashes
 - [Issue 198](https://github.com/Azure/Communication/issues/198) SDK crashes if invalid Teams meeting link is entered
+- [Issue 276](https://github.com/Azure/Communication/issues/276) Team's meeting can't be unmuted before being admitted
+- [Issue 371](https://github.com/Azure/Communication/issues/371) Local video stream could be stuck if keep switching the local camera source quickly
+- [Issue 395](https://github.com/Azure/Communication/issues/395) Local video stream can't be switched to stop before the call connected
+- [Issue 368](https://github.com/Azure/Communication/issues/368) & [Issue 374](https://github.com/Azure/Communication/issues/374) UI/UX could be blocked if there is no/slow network when joining/in a call
+- [Issue 383](https://github.com/Azure/Communication/issues/383) Team's meeting has incorrect reflection of recordingFeature and transcriptionFeature
+- [Issue 391](https://github.com/Azure/Communication/issues/391) SDK crashes if input DisplayName is extremely long
+- [Issue 366](https://github.com/Azure/Communication/issues/366) Local video stream could be 180 degrees rotated after UIDevice Orientation value has been changed to Portrait mode
+- - [Issue 295](https://github.com/Azure/Communication/issues/295) Minor memory leaks from AzureCommunicationCallingSDK
